@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Foodie's Hub</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Delicious Food, Delivered Fresh</h2>
+    <p>Order your favorite meals anytime, anywhere.</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </section>
+
+  <!-- Menu Section -->
+<section id="menu">
+  <h2>Our Menu</h2>
+
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide">
+        
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1600&q=80" alt="Burger">
+        <div class="menu-text">
+          <h3>Burger</h3>
+          <p>Juicy burgers with crispy fries.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1600&q=80" alt="Pasta">
+        <div class="menu-text">
+          <h3>Pasta</h3>
+          <p>Authentic Italian flavors made fresh.</p>
+        </div>
+      </div>
+
+      <div class="swiper-slide">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1600&q=80" alt="Salad">
+        <div class="menu-text">
+          <h3>Salad</h3>
+          <p>Healthy, fresh, and delicious bowls.</p>
+        </div>
+      </div>
+
+    </div>
+    <!-- Add navigation arrows -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <!-- Add pagination dots -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+    <!-- Order Section -->
+  <section id="order">
+    <h2>Place Your Order</h2>
+    <div class="form-box">
+      <form>
+        <label for="food">Select Food</label>
+        <select id="food" name="food">
+          <option>Pizza</option>
+          <option>Burger</option>
+          <option>Pasta</option>
+          <option>Salad</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" min="1" required>
+
+        <label for="address">Delivery Address</label>
+        <textarea id="address" name="address" required></textarea>
+
+        <button type="submit">Order Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation">
+    <h2>Book a Table</h2>
+    <div class="form-box">
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required>
+
+        <label for="time">Time</label>
+        <input type="time" id="time" name="time" required>
+
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" name="guests" min="1" required>
+
+        <button type="submit">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At <strong>Foodie's Hub</strong>, we are passionate about serving fresh, delicious, and hygienic food. Whether you crave pizza, pasta, or a light salad, our chefs prepare every meal with love and care to give you the best dining experience.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 Email: support@foodieshub.com</p>
+    <p>📞 Phone : +91 8709878045</p>
+    <p>📍 Address: 123 Food Street, Buxar, India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Foodie's Hub | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
